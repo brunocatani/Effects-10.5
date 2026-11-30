@@ -1,0 +1,10 @@
+/build-fast/
+/build-tests/
+/package/
+/CMakeUserPresets.json
+/.vs/
+*.user
+*.VC.db
+*.VC.opendb
+AGENTS.md
+/tex/

@@ -1,0 +1,5 @@
+LIBRARY "effects_10.5.dll"
+EXPORTS
+    F4SEPlugin_Version DATA
+    F4SEPlugin_Query
+    F4SEPlugin_Load

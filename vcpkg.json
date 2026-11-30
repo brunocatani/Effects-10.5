@@ -1,0 +1,29 @@
+{
+  "name": "effects-10-5",
+  "version-string": "0.1.0",
+  "description": "Effects 10.5 ENB preset renderer for Fallout 4 VR",
+  "dependencies": [
+    "directxtex",
+    "effects11",
+    "minhook",
+    "rapidcsv",
+    "rsm-mmio",
+    "spdlog",
+    "xbyak"
+  ],
+  "builtin-baseline": "b4a3d89125e45bc8f80fb94bef9761d4f4e14fb9",
+  "overrides": [
+    {
+      "name": "minhook",
+      "version": "1.3.4"
+    },
+    {
+      "name": "fmt",
+      "version": "10.2.1"
+    },
+    {
+      "name": "spdlog",
+      "version": "1.13.0"
+    }
+  ]
+}
